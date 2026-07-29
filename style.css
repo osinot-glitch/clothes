@@ -1,0 +1,85 @@
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 17px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-between;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(64, 64, 64);
+    color: white;
+}
+.logo{
+    display: flex;
+    gap: 70px;
+    padding: 30px;
+}
+.icons {
+    display: flex;
+    gap: 80px;
+    padding: 30px;
+    padding-right: 80px;
+}
+h1{
+    padding-left: 80px;
+}
+main{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.discover{
+    padding-right: 390px;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+button{
+    margin-left: 90px;
+    padding: 23px;
+    border: none;
+    border-radius: 15px;
+    background-color:  rgb(64, 64, 64);
+    color: white;
+}
+.img1{
+    margin-right: 100px;
+    border: 1px solid;
+    margin-top: 60px;
+    border-radius: 10px;
+    color: white;
+}
+.bottom{
+    display: flex;
+    justify-content: center;
+    gap: 190px;
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+.img2{
+    border: 1px solid;
+    border-radius: 7px;
+     background-color: rgb(64, 64, 64);
+    color: white;
+}
+h2{
+    text-align: center;
+}
+.img3{
+    border: 1px solid;
+    border-radius: 7px;
+    background-color: rgb(64, 64, 64);
+    color: white;
+}
+.img4{
+    border: 1px solid ;
+    border-radius: 7px;
+    background-color: rgb(64, 64, 64);
+    color: white;
+}
+body{
+    background-color: rgb(235, 228, 213);
+}
